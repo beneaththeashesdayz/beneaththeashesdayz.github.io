@@ -1,11 +1,11 @@
 {
   "source": "GTX Gaming DayZ Chernarus live server",
-  "syncedAt": "2026-11-29T14:22:47.093283+00:00",
+  "syncedAt": "2026-11-29T15:21:27.953495+00:00",
   "marketPath": "profiles/ExpansionMod/Market",
   "tradersPath": "profiles/ExpansionMod/Traders",
   "traderZonesPath": "mpmissions/dayzOffline.chernarusplus/expansion/traderzones",
   "marketSettingsPath": "mpmissions/dayzOffline.chernarusplus/expansion/settings/MarketSettings.json",
-  "marketFileCount": 429,
+  "marketFileCount": 430,
   "traderFileCount": 37,
   "traderZoneFileCount": 23,
   "files": [
@@ -257,7 +257,7 @@
     {
       "group": "market",
       "filename": "Animal_Byproducts.json",
-      "sha256": "f9a564ec1789251139f007c5809e4ef9c23a5161ca6de15f8ede6619c98551b3",
+      "sha256": "9f34d0ac558da1dd159fea50cc6ae5e002a8dea937f2cf7d99f4b9e01ed5918f",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -2335,6 +2335,13 @@
     },
     {
       "group": "market",
+      "filename": "My_DF_Medicals.json",
+      "sha256": "12bf32db3ce32df64bc921297162767e8e6e58146f0c87ed5acd1ae6bb9d6a6f",
+      "topLevelType": "object",
+      "entryCount": 7
+    },
+    {
+      "group": "market",
       "filename": "MYDF_Ammo.json",
       "sha256": "32e7ba9fe060c06e922094e30362fff149df1578a7964578dcf87e687768f29b",
       "topLevelType": "object",
@@ -3197,7 +3204,7 @@
     {
       "group": "traders",
       "filename": "Exotric_Vehicle_Parts.json",
-      "sha256": "eec37fcb0b8c160ae7e4b4ba35cba28e8c2d67b14a4e245d81fa8e8004a672d9",
+      "sha256": "ab4b1e069dfb3ce419eb4cf7f91c911b80105e755c09b4efc3ae80817dc481bb",
       "topLevelType": "object",
       "entryCount": 13
     },
@@ -3225,7 +3232,7 @@
     {
       "group": "traders",
       "filename": "Medicals.json",
-      "sha256": "942e4d1bfbcfaf38cd6107e9d8a0573a8fcdbd71de99c0d9128a3c16a6bfff27",
+      "sha256": "39ff188f9fca87c60cd7995a6bfa25565d67cac6abba9cb547ca881548d50f64",
       "topLevelType": "object",
       "entryCount": 13
     },
@@ -3358,7 +3365,7 @@
     {
       "group": "traderzones",
       "filename": "Hunting.json",
-      "sha256": "9751476c4b85ef70ea3fc3c69c2344ff0e731b7c08f8f496719740049f9f56ac",
+      "sha256": "cf4df6a1852b731ad46fc381d3084d142cf378a5bd80b720025f70590056427e",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -3393,7 +3400,7 @@
     {
       "group": "traderzones",
       "filename": "Main_Medicals_Trader.json",
-      "sha256": "c84be8047f73e11c7f7ac4ec0380d86938cfbaa8de559cfcdb9111cb80554a61",
+      "sha256": "0edb5971983c203850d1f2c81b390bdc5fed9c0007b80722b6a018d245a282c3",
       "topLevelType": "object",
       "entryCount": 7
     },

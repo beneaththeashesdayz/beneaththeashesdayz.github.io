@@ -18,7 +18,8 @@
   "DisplayCurrencyName": "BTA Dollars",
   "UseCategoryOrder": 0,
   "Categories": [
-    "Medical:1"
+    "Medical:1",
+    "My_DF_Medicals:2"
   ],
   "Items": {}
 }
