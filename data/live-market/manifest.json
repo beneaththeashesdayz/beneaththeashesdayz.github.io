@@ -1,6 +1,6 @@
 {
   "source": "GTX Gaming DayZ Chernarus live server",
-  "syncedAt": "2026-11-29T02:24:03.436712+00:00",
+  "syncedAt": "2026-11-29T03:19:26.841002+00:00",
   "marketPath": "profiles/ExpansionMod/Market",
   "tradersPath": "profiles/ExpansionMod/Traders",
   "traderZonesPath": "mpmissions/dayzOffline.chernarusplus/expansion/traderzones",
@@ -1118,7 +1118,7 @@
     {
       "group": "market",
       "filename": "Car_Keys.json",
-      "sha256": "21143dbf0d012d38131a6ff978e23686441cfa4548b1154293a6e0a71e3e3c2d",
+      "sha256": "90b188456212190f513842150e0786d1d78ca14cb734685702261b578b2a1691",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -3344,7 +3344,7 @@
     {
       "group": "traderzones",
       "filename": "Fishing_Trader.json",
-      "sha256": "ff134d1395a7781eecaad61964baf1f5dce693193b2766349a43337ac56cfdab",
+      "sha256": "80ad6bc411b0f01e2810987bf956ea2a217a3ca79d9510d46ee58d95b538efc2",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -3407,7 +3407,7 @@
     {
       "group": "traderzones",
       "filename": "Main_Weapons_Trader.json",
-      "sha256": "d580daf25e44ac8106ed569137b6223875cb42fd683abe19266aa8f417014bc7",
+      "sha256": "ed1f14d0e5f3433b9a664e9934268fbfe581b212a557a38bd5f8791e3ac94024",
       "topLevelType": "object",
       "entryCount": 7
     },
