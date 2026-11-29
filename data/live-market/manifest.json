@@ -1,6 +1,6 @@
 {
   "source": "GTX Gaming DayZ Chernarus live server",
-  "syncedAt": "2026-11-29T20:19:59.018141+00:00",
+  "syncedAt": "2026-11-29T21:19:58.426273+00:00",
   "marketPath": "profiles/ExpansionMod/Market",
   "tradersPath": "profiles/ExpansionMod/Traders",
   "traderZonesPath": "mpmissions/dayzOffline.chernarusplus/expansion/traderzones",
@@ -3344,7 +3344,7 @@
     {
       "group": "traderzones",
       "filename": "ExoticVehicleTrader.json",
-      "sha256": "a63baece301eeec63b7bc0e9b04c7823be7026720ca9171ed359cf05c50961a9",
+      "sha256": "599f400d457b0334bb89a8c096c28d0e62380089b5ff779b4dbbc8bc245f0274",
       "topLevelType": "object",
       "entryCount": 7
     },
