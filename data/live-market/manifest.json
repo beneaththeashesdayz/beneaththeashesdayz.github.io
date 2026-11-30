@@ -1,6 +1,6 @@
 {
   "source": "GTX Gaming DayZ Chernarus live server",
-  "syncedAt": "2026-11-30T05:24:47.312363+00:00",
+  "syncedAt": "2026-11-30T06:22:32.276047+00:00",
   "marketPath": "profiles/ExpansionMod/Market",
   "tradersPath": "profiles/ExpansionMod/Traders",
   "traderZonesPath": "mpmissions/dayzOffline.chernarusplus/expansion/traderzones",
@@ -3386,7 +3386,7 @@
     {
       "group": "traderzones",
       "filename": "Main_Clothing_Trader.json",
-      "sha256": "2b87f4d593c639d33a3a313298d6ebaf0a9b15e9f974d3d7e31fd855a4e853de",
+      "sha256": "229e12d9a61b873efd4f8792a5c99a8a90a147179dd9a99da4053b2977c44071",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -3414,7 +3414,7 @@
     {
       "group": "traderzones",
       "filename": "Main_Weapons_Trader.json",
-      "sha256": "db93ae38b8792934d51223eeed5e44e8ad6ca41cf400304190c3d1bd8d8b105c",
+      "sha256": "963886152d9c2f30bc3636d48888e019bd627a7e154f50e4ef22142e2e06f09f",
       "topLevelType": "object",
       "entryCount": 7
     },
