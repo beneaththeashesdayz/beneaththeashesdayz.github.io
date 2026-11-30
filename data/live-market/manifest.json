@@ -1,6 +1,6 @@
 {
   "source": "GTX Gaming DayZ Chernarus live server",
-  "syncedAt": "2026-11-30T04:22:04.479090+00:00",
+  "syncedAt": "2026-11-30T05:24:47.312363+00:00",
   "marketPath": "profiles/ExpansionMod/Market",
   "tradersPath": "profiles/ExpansionMod/Traders",
   "traderZonesPath": "mpmissions/dayzOffline.chernarusplus/expansion/traderzones",
@@ -3323,7 +3323,7 @@
     {
       "group": "traderzones",
       "filename": "Collectables.json",
-      "sha256": "45939c4cabf07abca1092a837301289231071147267485113af759ff4989e5f5",
+      "sha256": "3e4553fcb3bd7e3d226329ac15ba43f76990522adfd5e3fefa85291d7eb58b1b",
       "topLevelType": "object",
       "entryCount": 7
     },
@@ -3379,7 +3379,7 @@
     {
       "group": "traderzones",
       "filename": "Main_BuildingSupplies_Trader.json",
-      "sha256": "33469e72e48a5b5f95c2696b0d487075383a860a5c600c44ebe938bbdbbf0e96",
+      "sha256": "0eb01ed137b78b6b3908bc11860e2fa8d60aef03f7796256a8e895217f7798e0",
       "topLevelType": "object",
       "entryCount": 7
     },
