@@ -7,27 +7,54 @@
   <meta name="description" content="Meet the people who help build, maintain and support Beneath the Ashes.">
   <link rel="stylesheet" href="../styles.css?v=team-spacing-3">
   <style>
-    .team-page .team-owners,.team-page .team-moderators,.team-page .server-team{min-height:0;padding:28px}
-    .team-page .team-owners{margin-top:8px}
-    .team-page .team-owners p,.team-page .team-moderators p{max-width:760px}
-    .team-page .team-owners .chips,.team-page .team-moderators .chips{justify-content:flex-start;padding-top:20px}
-    .team-page .team-administration{margin:30px 0}
-    .team-page .team-administration .section-heading h2{text-transform:uppercase;letter-spacing:-.03em;line-height:1.1}
-    .team-page .server-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
-    .team-page .server-team{min-width:0}
-    .team-page .server-team h3{margin:0 0 24px;font-size:clamp(1.65rem,2.8vw,2.4rem);line-height:1.05;letter-spacing:-.035em;text-transform:uppercase}
-    .team-page .team-ranks{display:grid;gap:18px;margin:0}
-    .team-page .team-rank+ .team-rank{border-top:1px solid var(--line);padding-top:18px}
-    .team-page .team-ranks dt{color:#dfb795;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-    .team-page .team-rank-head dt{color:var(--ember);font-weight:900}
-    .team-page .team-ranks .chips{margin:10px 0 0;padding:0;justify-content:flex-start}
-    .team-page .team-moderators{margin-bottom:24px}
-    .team-page .community-info>div{min-width:0}
-    .team-page .community-info .button{max-width:100%;white-space:normal;text-align:center;justify-content:center}
-    @media(max-width:900px){.team-page .server-team-grid{grid-template-columns:1fr}}
+    .team-page .team-art-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+    .team-page .network-leadership{max-width:930px;margin:4px auto 36px;padding:0 0 30px;text-align:center}
+    .team-page .network-leadership h2{margin:0;font-size:1.25rem;font-weight:800;letter-spacing:.015em}
+    .team-page .network-leadership>p{margin:8px 0 0;color:var(--muted);font-size:.88rem;line-height:1.6}
+    .team-page .owner-profiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:25px}
+    .team-page .owner-profile{min-width:0}
+    .team-page .owner-crown{display:block;width:28px;height:28px;margin:0 auto 11px;color:#b28b60;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linejoin:round;stroke-linecap:round}
+    .team-page .owner-name{font-size:clamp(1.05rem,1.7vw,1.25rem);font-weight:750;color:#eee8df;letter-spacing:-.015em}
+    .team-page .owner-role{margin:7px 0 0;font-size:.69rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:#ab9c8c}
+    .team-page .owner-name,.team-page .staff-name{text-decoration:none;text-underline-offset:5px;text-decoration-color:#87633d}
+    .team-page .owner-name:hover,.team-page .staff-name:hover{text-decoration:underline;color:#f1d6ba}
+    .team-page main a:focus-visible{outline:2px solid #c69a52;outline-offset:5px}
+    .team-page .team-administration{margin:0 0 34px}
+    .team-page .team-section-heading{display:flex;align-items:center;gap:18px;margin:0 0 18px;font-size:1.4rem;font-weight:800;letter-spacing:-.02em}
+    .team-page .team-section-heading:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#514137,transparent)}
+    .team-page .server-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+    .team-page .server-team{min-width:0;overflow:hidden;border:1px solid #343637;background:linear-gradient(155deg,#15191a,#101213)}
+    .team-page .server-scene{position:relative;height:142px;isolation:isolate;background:radial-gradient(ellipse at 80% 0,rgba(179,128,74,.11),transparent 68%),#161c1b}
+    .team-page .server-chernarus{--terrain-color:#7d8974}
+    .team-page .server-nasdara{--terrain-color:#ab8c65}
+    .team-page .server-deer-isle{--terrain-color:#73928e}
+    .team-page .server-nasdara .server-scene{background:radial-gradient(ellipse at 20% 0,rgba(162,118,62,.16),transparent 75%),#211e19}
+    .team-page .server-deer-isle .server-scene{background:radial-gradient(ellipse at 80% 0,rgba(106,133,130,.12),transparent 75%),#151d20}
+    .team-page .terrain-art{position:absolute;inset:0;width:100%;height:100%;color:var(--terrain-color);opacity:.55}
+    .team-page .server-nasdara .terrain-art{transform:scaleX(-1)}
+    .team-page .server-deer-isle .terrain-art{transform:rotate(180deg)}
+    .team-page .server-scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,14,15,.06),rgba(12,15,16,.25) 30%,#121617 100%);z-index:1}
+    .team-page .server-scene h3{position:absolute;z-index:2;left:20px;right:20px;bottom:13px;margin:0;color:#f0ece5;font-size:1.65rem;line-height:1.1;letter-spacing:-.025em;text-transform:uppercase;text-shadow:0 2px 12px #080b0c}
+    .team-page .team-ranks{display:grid;gap:16px;margin:0;padding:10px 20px 21px}
+    .team-page .team-rank+ .team-rank{border-top:1px solid #292e2f;padding-top:13px}
+    .team-page .team-ranks dt{color:#9d948a;font-size:.62rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+    .team-page .team-rank-head dt{color:#bd9570}
+    .team-page .team-ranks dd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:7px 0 0;line-height:1.4}
+    .team-page .staff-name{color:#c6c1b8;font-size:.96rem;font-weight:500}
+    .team-page .team-rank-head .staff-name{color:#eee8df;font-size:1.12rem;font-weight:750;letter-spacing:-.015em}
+    .team-page .staff-separator{color:#62574c;font-size:.85rem}
+    .team-page .team-recruitment{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:23px 0;margin:0 0 22px;border-top:1px solid #3c3731;border-bottom:1px solid #302e2b}
+    .team-page .recruitment-copy .project-label{color:#a8917c;font-size:.61rem;letter-spacing:.14em}
+    .team-page .team-recruitment h2{margin:7px 0 8px;font-size:1.3rem;font-weight:800;letter-spacing:-.02em}
+    .team-page .team-recruitment p{max-width:590px;margin:0;color:var(--muted);font-size:.86rem;line-height:1.65}
+    .team-page .recruitment-actions{display:grid;gap:13px;padding-left:22px;border-left:1px solid #514137}
+    .team-page .moderator-application{display:grid;gap:6px;color:#eee8df;font-size:.9rem;font-weight:700;text-underline-offset:4px}
+    .team-page .accepting-notice{color:#b79a7e;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .team-page .artist-application{color:#aaa49c;font-size:.76rem;text-underline-offset:4px}
+    .team-page .moderator-application:hover,.team-page .artist-application:hover{color:#eed4b9;text-decoration:underline}
+    @media(max-width:900px){.team-page .server-team-grid{grid-template-columns:1fr}.team-page .server-scene{height:130px}.team-page .team-recruitment{grid-template-columns:1fr;gap:20px}.team-page .recruitment-actions{justify-self:start}}
+    @media(max-width:540px){.team-page .owner-profiles{grid-template-columns:1fr;gap:21px;margin-top:24px}.team-page .owner-crown{width:23px;height:23px;margin-bottom:7px}.team-page .owner-name{font-size:1.12rem}.team-page .owner-role{margin-top:5px}.team-page .network-leadership{margin-bottom:27px;padding-bottom:3px}.team-page .team-section-heading{font-size:1.25rem}.team-page .team-administration{margin-bottom:25px}}
     @media(max-width:430px){
-      .team-page .team-owners,.team-page .team-moderators,.team-page .server-team{padding:23px 20px}
-      .team-page .team-administration .section-heading h2{font-size:1.7rem}
       .team-page header{padding-top:58px}
       .team-page .site-support-link,.team-page .site-store-link,.team-page .site-discord-link{width:calc((100% - 48px)/3)!important;padding:0 4px!important;min-height:34px!important;font-size:.48rem!important}
       .team-page .site-support-link{left:12px!important;right:auto!important}
@@ -40,6 +67,20 @@
 <body class="team-page">
 <header><div class="wrap"><div class="brand"><div class="mark"><span>🔥</span></div><div>Beneath the Ashes</div></div></div></header>
 <main class="wrap">
+  <svg class="team-art-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="team-crown" viewBox="0 0 32 32"><path d="m5 10 5 5 6-9 6 9 5-5-3 14H8zM9 28h14"/></symbol>
+      <filter id="team-grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+      <symbol id="team-terrain" viewBox="0 0 600 240">
+        <rect width="600" height="240" filter="url(#team-grain)" opacity=".065"/>
+        <g fill="none" stroke="currentColor" stroke-width=".85">
+          <path d="M-35 28C28-33 148-9 174 51s-56 77-14 124 135 29 167 80M-27 51C37-2 127 14 149 58s-51 75-12 122 114 35 150 79M-19 75C42 29 104 36 124 66s-44 68-12 117 94 40 126 78M-10 99C43 61 84 58 101 75s-38 60-12 110 73 46 100 78M-4 124C38 98 64 83 78 88s-29 49-11 99 53 51 72 76"/>
+          <path d="M258-30c-34 61-35 112 23 133s111-24 145 12 12 95 61 147M286-26c-31 56-30 94 14 111s110-23 143 15 15 96 64 151M315-23c-28 49-26 76 8 86s105-20 137 19 22 95 66 155M345-22c-26 44-22 58 4 63s97-18 130 23 24 96 69 160M376-21c-23 36-16 40 3 42s86-17 120 24 30 97 73 164M408-19c-12 21-10 23 5 23s73-14 105 22 42 98 77 165M455-22c36 0 53 6 81 35s51 94 77 142M495-22c29 5 44 13 65 36s43 72 57 100"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
   <section class="project-hero">
     <div class="page-context"><a class="back" href="../">← Home</a></div>
     <div class="kicker">The Beneath the Ashes Team</div>
@@ -47,55 +88,45 @@
     <p>Every safe haven, event, custom feature and late-night fix exists because of the people below. Their time, creativity and dedication help keep Beneath the Ashes alive for the community.</p>
   </section>
 
-  <section class="project-card team-owners" aria-labelledby="owners-heading">
-    <div class="project-label">Network Ownership</div>
-    <h2 id="owners-heading">Owners</h2>
-    <p>Guiding the vision and future of the entire Beneath the Ashes network.</p>
-    <div class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><a class="chip" href="https://discord.com/users/122540746069901312" target="_blank" rel="noopener noreferrer">The Governor</a><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></div>
+  <section class="network-leadership team-owners" aria-labelledby="owners-heading">
+    <h2 id="owners-heading">Network Leadership</h2>
+    <p>Guiding the entire Beneath the Ashes network.</p>
+    <div class="owner-profiles">
+      <div class="owner-profile"><svg class="owner-crown" aria-hidden="true" focusable="false"><use href="#team-crown"/></svg><a class="owner-name" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><p class="owner-role">Co-Owner</p></div>
+      <div class="owner-profile"><svg class="owner-crown" aria-hidden="true" focusable="false"><use href="#team-crown"/></svg><a class="owner-name" href="https://discord.com/users/122540746069901312" target="_blank" rel="noopener noreferrer">The Governor</a><p class="owner-role">Co-Owner</p></div>
+      <div class="owner-profile"><svg class="owner-crown" aria-hidden="true" focusable="false"><use href="#team-crown"/></svg><a class="owner-name" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a><p class="owner-role">Co-Owner</p></div>
+    </div>
   </section>
 
   <section class="team-administration" aria-labelledby="administration-heading">
-    <div class="section-heading"><div><div class="project-label">Server-specific Roles</div><h2 id="administration-heading">Administration Teams</h2></div></div>
+    <h2 class="team-section-heading" id="administration-heading">Server Leadership</h2>
     <div class="server-team-grid">
-      <article class="project-card server-team" aria-labelledby="chernarus-team-heading">
-        <h3 id="chernarus-team-heading">Chernarus</h3>
+      <article class="server-team server-chernarus" aria-labelledby="chernarus-team-heading">
+        <div class="server-scene"><svg class="terrain-art" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#team-terrain"/></svg><h3 id="chernarus-team-heading">Chernarus</h3></div>
         <dl class="team-ranks">
-          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
-          <div class="team-rank"><dt>Admins</dt><dd class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><a class="chip" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
+          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd><a class="staff-name" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
+          <div class="team-rank"><dt>Admins</dt><dd><a class="staff-name" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><span class="staff-separator" aria-hidden="true">·</span><a class="staff-name" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
         </dl>
       </article>
-      <article class="project-card server-team" aria-labelledby="nasdara-team-heading">
-        <h3 id="nasdara-team-heading">Nasdara</h3>
-        <dl class="team-ranks">
-          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a></dd></div>
-        </dl>
+      <article class="server-team server-nasdara" aria-labelledby="nasdara-team-heading">
+        <div class="server-scene"><svg class="terrain-art" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#team-terrain"/></svg><h3 id="nasdara-team-heading">Nasdara</h3></div>
+        <dl class="team-ranks"><div class="team-rank team-rank-head"><dt>Head Admin</dt><dd><a class="staff-name" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a></dd></div></dl>
       </article>
-      <article class="project-card server-team" aria-labelledby="deer-isle-team-heading">
-        <h3 id="deer-isle-team-heading">Deer Isle</h3>
+      <article class="server-team server-deer-isle" aria-labelledby="deer-isle-team-heading">
+        <div class="server-scene"><svg class="terrain-art" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#team-terrain"/></svg><h3 id="deer-isle-team-heading">Deer Isle</h3></div>
         <dl class="team-ranks">
-          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
-          <div class="team-rank"><dt>Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
+          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd><a class="staff-name" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
+          <div class="team-rank"><dt>Admin</dt><dd><a class="staff-name" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
         </dl>
       </article>
     </div>
   </section>
 
-  <section class="project-card team-moderators" aria-labelledby="moderators-heading">
-    <div class="project-label">Community Support</div>
-    <h2 id="moderators-heading">Moderator Team</h2>
-    <p>Helping keep the peace, supporting players and ensuring Beneath the Ashes remains fair and welcoming.</p>
-    <div class="chips"><a class="chip" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848673358708748" target="_blank" rel="noopener noreferrer">Now accepting applications</a></div>
-  </section>
-
-  <section class="server-info community-info">
-    <div>
-      <div class="project-label">Join the Team</div>
-      <h2>Help Build Beneath the Ashes</h2>
-      <p>Bring your skills to the community. Open an application below to join the team.</p>
-    </div>
-    <div class="project-links">
-      <a class="button" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848673358708748" target="_blank" rel="noopener noreferrer">Moderator Application →</a>
-      <a class="button" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848489807708343" target="_blank" rel="noopener noreferrer">Retexture Artist Application →</a>
+  <section class="team-recruitment" aria-labelledby="moderators-heading">
+    <div class="recruitment-copy"><div class="project-label">Community Support · Join the Team</div><h2 id="moderators-heading">Moderator Team</h2><p>Helping keep the peace, supporting players and ensuring Beneath the Ashes remains fair and welcoming.</p></div>
+    <div class="recruitment-actions">
+      <a class="moderator-application" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848673358708748" target="_blank" rel="noopener noreferrer"><span class="accepting-notice">Now accepting applications</span><span>Moderator Application ↗</span></a>
+      <a class="artist-application" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848489807708343" target="_blank" rel="noopener noreferrer">Retexture Artist Application ↗</a>
     </div>
   </section>
 
