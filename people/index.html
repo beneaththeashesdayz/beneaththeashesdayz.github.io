@@ -6,6 +6,36 @@
   <title>The People Behind the Ashes | Beneath the Ashes</title>
   <meta name="description" content="Meet the people who help build, maintain and support Beneath the Ashes.">
   <link rel="stylesheet" href="../styles.css?v=team-spacing-3">
+  <style>
+    .team-page .team-owners,.team-page .team-moderators,.team-page .server-team{min-height:0;padding:28px}
+    .team-page .team-owners{margin-top:8px}
+    .team-page .team-owners p,.team-page .team-moderators p{max-width:760px}
+    .team-page .team-owners .chips,.team-page .team-moderators .chips{justify-content:flex-start;padding-top:20px}
+    .team-page .team-administration{margin:30px 0}
+    .team-page .team-administration .section-heading h2{text-transform:uppercase;letter-spacing:-.03em;line-height:1.1}
+    .team-page .server-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+    .team-page .server-team{min-width:0}
+    .team-page .server-team h3{margin:0 0 24px;font-size:clamp(1.65rem,2.8vw,2.4rem);line-height:1.05;letter-spacing:-.035em;text-transform:uppercase}
+    .team-page .team-ranks{display:grid;gap:18px;margin:0}
+    .team-page .team-rank+ .team-rank{border-top:1px solid var(--line);padding-top:18px}
+    .team-page .team-ranks dt{color:#dfb795;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .team-page .team-rank-head dt{color:var(--ember);font-weight:900}
+    .team-page .team-ranks .chips{margin:10px 0 0;padding:0;justify-content:flex-start}
+    .team-page .team-moderators{margin-bottom:24px}
+    .team-page .community-info>div{min-width:0}
+    .team-page .community-info .button{max-width:100%;white-space:normal;text-align:center;justify-content:center}
+    @media(max-width:900px){.team-page .server-team-grid{grid-template-columns:1fr}}
+    @media(max-width:430px){
+      .team-page .team-owners,.team-page .team-moderators,.team-page .server-team{padding:23px 20px}
+      .team-page .team-administration .section-heading h2{font-size:1.7rem}
+      .team-page header{padding-top:58px}
+      .team-page .site-support-link,.team-page .site-store-link,.team-page .site-discord-link{width:calc((100% - 48px)/3)!important;padding:0 4px!important;min-height:34px!important;font-size:.48rem!important}
+      .team-page .site-support-link{left:12px!important;right:auto!important}
+      .team-page .site-store-link{left:calc((100% - 48px)/3 + 24px)!important;right:auto!important}
+      .team-page .site-discord-link{left:auto!important;right:12px!important;gap:5px!important}
+      .team-page .site-discord-link svg{width:14px!important;height:14px!important}
+    }
+  </style>
 </head>
 <body class="team-page">
 <header><div class="wrap"><div class="brand"><div class="mark"><span>🔥</span></div><div>Beneath the Ashes</div></div></div></header>
@@ -17,10 +47,44 @@
     <p>Every safe haven, event, custom feature and late-night fix exists because of the people below. Their time, creativity and dedication help keep Beneath the Ashes alive for the community.</p>
   </section>
 
-  <section class="project-grid">
-    <div class="project-card"><div class="project-label">Leadership</div><h2>Owners</h2><p>Guiding the vision and future of Beneath the Ashes.</p><div class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><a class="chip" href="https://discord.com/users/122540746069901312" target="_blank" rel="noopener noreferrer">The Governor</a><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></div></div>
-    <div class="project-card"><div class="project-label">Operations</div><h2>Head Developer<br>& Head Admin</h2><p>Turning ideas into reality while keeping the world running smoothly.</p><p><strong>Nasdara:</strong> Head Admin<br><strong>Chernarus:</strong> Admin</p><div class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a></div></div><div class="project-card"><div class="project-label">Operations</div><h2>Admin</h2><p>Managing daily operations, supporting players, and ensuring the world of Beneath the Ashes runs smoothly.</p><p><strong>Chernarus &amp; Deer Isle:</strong> Admin</p><div class="chips"><a class="chip" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54Ace</a></div></div>
-    <div class="project-card"><div class="project-label">Community Support</div><h2>Moderator<br>Team</h2><p>Helping keep the peace, supporting players and ensuring Beneath the Ashes remains fair and welcoming.</p><div class="chips"><a class="chip" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848673358708748" target="_blank" rel="noopener noreferrer">Now accepting applications</a></div></div>
+  <section class="project-card team-owners" aria-labelledby="owners-heading">
+    <div class="project-label">Network Ownership</div>
+    <h2 id="owners-heading">Owners</h2>
+    <p>Guiding the vision and future of the entire Beneath the Ashes network.</p>
+    <div class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><a class="chip" href="https://discord.com/users/122540746069901312" target="_blank" rel="noopener noreferrer">The Governor</a><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></div>
+  </section>
+
+  <section class="team-administration" aria-labelledby="administration-heading">
+    <div class="section-heading"><div><div class="project-label">Server-specific Roles</div><h2 id="administration-heading">Administration Teams</h2></div></div>
+    <div class="server-team-grid">
+      <article class="project-card server-team" aria-labelledby="chernarus-team-heading">
+        <h3 id="chernarus-team-heading">Chernarus</h3>
+        <dl class="team-ranks">
+          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
+          <div class="team-rank"><dt>Admins</dt><dd class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a><a class="chip" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
+        </dl>
+      </article>
+      <article class="project-card server-team" aria-labelledby="nasdara-team-heading">
+        <h3 id="nasdara-team-heading">Nasdara</h3>
+        <dl class="team-ranks">
+          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/916788108601741342" target="_blank" rel="noopener noreferrer">BiGGuN</a></dd></div>
+        </dl>
+      </article>
+      <article class="project-card server-team" aria-labelledby="deer-isle-team-heading">
+        <h3 id="deer-isle-team-heading">Deer Isle</h3>
+        <dl class="team-ranks">
+          <div class="team-rank team-rank-head"><dt>Head Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/706586460471427133" target="_blank" rel="noopener noreferrer">MrsWiseGuy17</a></dd></div>
+          <div class="team-rank"><dt>Admin</dt><dd class="chips"><a class="chip" href="https://discord.com/users/702263605776744568" target="_blank" rel="noopener noreferrer">54ACE</a></dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="project-card team-moderators" aria-labelledby="moderators-heading">
+    <div class="project-label">Community Support</div>
+    <h2 id="moderators-heading">Moderator Team</h2>
+    <p>Helping keep the peace, supporting players and ensuring Beneath the Ashes remains fair and welcoming.</p>
+    <div class="chips"><a class="chip" href="https://discord.com/channels/1278830251383721984/1531355999829622887/1533848673358708748" target="_blank" rel="noopener noreferrer">Now accepting applications</a></div>
   </section>
 
   <section class="server-info community-info">
