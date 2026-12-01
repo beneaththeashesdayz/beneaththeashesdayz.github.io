@@ -226,5 +226,17 @@
   </script>
   <script src="bigguns-bounty-hunt/status.js?v=1"></script>
   <script src="ash-ledger/status.js?v=2"></script>
+  <script id="current-events-visibility">
+    (function () {
+      var section = document.getElementById('current-events');
+      var list = document.getElementById('current-event-list');
+      if (!section || !list) return;
+      function updateVisibility() {
+        section.hidden = !list.querySelector('.reward-card');
+      }
+      updateVisibility();
+      new MutationObserver(updateVisibility).observe(list, { childList: true });
+    })();
+  </script>
 </body>
 </html>
