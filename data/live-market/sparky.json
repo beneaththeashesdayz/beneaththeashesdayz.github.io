@@ -1,7 +1,7 @@
 {
   "source": "Beneath the Ashes Chernarus live LB Master garage",
   "status": "ok",
-  "syncedAt": "2026-12-02T00:24:33.630366+00:00",
+  "syncedAt": "2026-12-02T01:24:28.321486+00:00",
   "currency": {
     "prefix": "$",
     "suffix": "",
@@ -784,8 +784,8 @@
     }
   ],
   "impound": {
-    "defaultImpoundAfterTime": -1,
-    "minPlayerDistanceForImpound": 5.0,
+    "defaultImpoundAfterTime": 14400,
+    "minPlayerDistanceForImpound": 5,
     "impoundVehiclesProtectedByFlagpole": 1,
     "impoundRuinedVehicles": 1,
     "ruinedVehiclesRequireVehicleInsurance": 1,
@@ -794,7 +794,7 @@
     "rebuyCostBuyFraction": 0.10000000149011612,
     "rebuyCostBase": 0,
     "impoundTimePenalty": 0,
-    "ruinedVehicleRebuyCostFraction": 0.0,
+    "ruinedVehicleRebuyCostFraction": 0,
     "ruinedRebuyCostBase": 0,
     "impoundTimePenaltyRuined": 0,
     "costForExceedingMaxSlots": 10000
