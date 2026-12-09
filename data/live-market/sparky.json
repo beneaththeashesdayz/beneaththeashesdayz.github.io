@@ -1,7 +1,7 @@
 {
   "source": "Beneath the Ashes Chernarus live LB Master garage",
   "status": "ok",
-  "syncedAt": "2026-12-09T17:24:54.769235+00:00",
+  "syncedAt": "2026-12-09T18:19:39.680138+00:00",
   "currency": {
     "prefix": "$",
     "suffix": "",
@@ -799,7 +799,7 @@
     "impoundTimePenaltyRuined": 0,
     "costForExceedingMaxSlots": 10000
   },
-  "vehicleCount": 950,
+  "vehicleCount": 962,
   "vehicles": [
     {
       "name": "Civic",
@@ -65635,6 +65635,954 @@
         {
           "itemname": "HeadlightH7",
           "colorGroup": "Replacement_Headlight"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Camper1983",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983_Black",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Black",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver_Black",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver_Black",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood_Black",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk_Black",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983_Blue",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Blue",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver_Blue",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver_Blue",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood_Blue",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk_Blue",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983_Brown",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Brown",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver_Brown",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver_Brown",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood_Brown",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk_Brown",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983_Orange",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Orange",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver_Orange",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver_Orange",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood_Orange",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk_Orange",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Camper1983",
+      "itemname": "Van_Camper1983_Red",
+      "groupName": "Van_Camper1983",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Red",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Wheel",
+          "colorGroup": "Van_Camper1983_Wheel"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Driver_Red",
+          "colorGroup": "Van_Camper1983_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_CoDriver_Red",
+          "colorGroup": "Van_Camper1983_Doors_CoDriver"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Hood_Red",
+          "colorGroup": "Van_Camper1983_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Camper1983_Doors_Trunk_Red",
+          "colorGroup": "Van_Camper1983_Doors_Trunk"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Motorhome02",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02_Black",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Black",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver_Black",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver_Black",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood_Black",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper_Black",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02_Blue",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Blue",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver_Blue",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver_Blue",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood_Blue",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper_Blue",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02_Green",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Green",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver_Green",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver_Green",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood_Green",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper_Green",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02_Red",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Red",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver_Red",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver_Red",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood_Red",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper_Red",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
+        }
+      ]
+    },
+    {
+      "name": "Van Motorhome02",
+      "itemname": "Van_Motorhome02_Sand",
+      "groupName": "Van_Motorhome02",
+      "buyCost": -1,
+      "sellPrice": -1,
+      "repaintCost": -1,
+      "insuranceCost": 5000,
+      "color": "Sand",
+      "additionalCargoItems": [],
+      "attachmentItems": [
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Front",
+          "colorGroup": "Van_Motorhome02_Wheel_Front"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Wheel_Rear",
+          "colorGroup": "Van_Motorhome02_Wheel_Rear"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Driver_Sand",
+          "colorGroup": "Van_Motorhome02_Doors_Driver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_CoDriver_Sand",
+          "colorGroup": "Van_Motorhome02_Doors_coDriver"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Hood_Sand",
+          "colorGroup": "Van_Motorhome02_Doors_Hood"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Camper_Sand",
+          "colorGroup": "Van_Motorhome02_Doors_Camper"
+        },
+        {
+          "itemname": "Van_Motorhome02_Doors_Fridge",
+          "colorGroup": "Van_Motorhome02_Doors_Fridge"
+        },
+        {
+          "itemname": "CarBattery",
+          "colorGroup": "battery_car"
+        },
+        {
+          "itemname": "CarRadiator",
+          "colorGroup": "radiator_car"
+        },
+        {
+          "itemname": "SparkPlug",
+          "colorGroup": "sparkplug"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "HeadlightH7",
+          "colorGroup": "Replacement_Headlight"
+        },
+        {
+          "itemname": "FryingPan",
+          "colorGroup": "FryingPan"
+        },
+        {
+          "itemname": "LargeGasCanister",
+          "colorGroup": "GasCannisterLarge"
+        },
+        {
+          "itemname": "Van_WaterContainer",
+          "colorGroup": "Van_WaterContainer"
         }
       ]
     }
